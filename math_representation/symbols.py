@@ -24,6 +24,7 @@ class SymbolSpec(BaseModel):
     description: str = ""
 
 
+
 class FunctionSpec(BaseModel):
 
     function_id: str
@@ -33,6 +34,17 @@ class FunctionSpec(BaseModel):
     argument_symbol_ids: list[str]
 
     description: str = ""
+
+    # LaTeX 展示名称
+    latex_name: str | None = None
+
+    # 前几个参数作为函数下标
+    # 例如 V(n, x) -> V_n(x)
+    index_argument_count: int = Field(
+        default=0,
+        ge=0
+    )
+
 
 
 class DistributionSpec(BaseModel):

@@ -135,32 +135,45 @@ def build_scarf_registry():
             role="parameter",
             domain="open_unit_interval",
             description="折现因子"
+        ),
+        SymbolSpec(
+            symbol_id="h",
+            name="h",
+            role="parameter",
+            domain="positive_real",
+            description="差分步长"
         )
     ]
 
     functions = [
 
-        FunctionSpec(
-            function_id="V",
-            name="V",
-            argument_symbol_ids=["n", "x"],
-            description="价值函数"
-        ),
+    FunctionSpec(
+        function_id="V",
+        name="V",
+        argument_symbol_ids=["n", "x"],
+        latex_name="V",
+        index_argument_count=1,
+        description="价值函数"
+    ),
 
-        FunctionSpec(
-            function_id="G",
-            name="G",
-            argument_symbol_ids=["n", "y"],
-            description="辅助函数"
-        ),
+    FunctionSpec(
+        function_id="G",
+        name="G",
+        argument_symbol_ids=["n", "y"],
+        latex_name="G",
+        index_argument_count=1,
+        description="辅助函数"
+    ),
 
-        FunctionSpec(
-            function_id="L",
-            name="L",
-            argument_symbol_ids=["y"],
-            description="单期库存成本"
-        )
-    ]
+    FunctionSpec(
+        function_id="L",
+        name="L",
+        argument_symbol_ids=["y"],
+        latex_name="L",
+        index_argument_count=0,
+        description="单期库存成本"
+    )
+]
 
     distributions = [
 

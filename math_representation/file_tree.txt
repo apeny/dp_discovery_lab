@@ -1,0 +1,49 @@
+dp_discovery_lab/
+│
+├── app.py
+│
+├── core/
+│   ├── dp_schema.py
+│   └── validator.py
+│
+├── agent/
+│   ├── dp_agent.py
+│   └── llm_client.py
+│
+├── storage/
+│   ├── database.py
+│   └── repository.py
+│
+├── math_representation/          # M1 新增
+│   │
+│   ├── __init__.py
+│   │
+│   ├── ast_nodes.py              # 数学 AST 节点
+│   │
+│   ├── symbols.py                # 变量和参数
+│   │
+│   ├── functions.py              # 函数注册
+│   │
+│   ├── operators.py              # 数学算子注册
+│   │
+│   ├── expression.py             # 数学表达式对象
+│   │
+│   ├── parser.py                 # 受限表达式解析
+│   │
+│   ├── validator.py              # AST 结构校验
+│   │
+│   ├── printer.py                # AST 转数学展示格式
+│   │
+│   ├── provenance.py             # 来源和版本追踪
+│   │
+│   └── scarf_examples.py         # Scarf 测试表达式
+│
+├── tests/
+│   ├── test_ast.py
+│   ├── test_symbols.py
+│   ├── test_parser.py
+│   ├── test_validator.py
+│   └── test_scarf_examples.py
+│
+└── data/
+    └── dp_lab.sqlite3

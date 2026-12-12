@@ -36,3 +36,8 @@ def equation_to_json(equation: EquationRecord):
     return equation.model_dump_json(
         indent=2
     )
+
+# M1.3 DSL API; existing JSON helpers above remain compatible.
+from .dsl_parser import (
+    DSLParseError, MathematicalDSLParser, parse_expression, parse_equation,
+)

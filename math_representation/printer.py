@@ -271,7 +271,10 @@ class LatexPrinter:
                 for factor in node.factors
             ]
 
-            return r"\,".join(factors)
+            result = r"\,".join(factors)
+            if parent_precedence > 20:
+                return r"\left(" + result + r"\right)"
+            return result
 
         # ---------------------------------------------
         # 幂
@@ -281,16 +284,17 @@ class LatexPrinter:
 
             base = self._render(
                 node.base,
-                30
+                31
             )
 
             exponent = self._render(
                 node.exponent
             )
 
-            return (
-                f"{base}^{{{exponent}}}"
-            )
+            result = f"{base}^{{{exponent}}}"
+            if parent_precedence > 30:
+                return r"\left(" + result + r"\right)"
+            return result
 
         # ---------------------------------------------
         # 负号
@@ -298,13 +302,10 @@ class LatexPrinter:
 
         if isinstance(node, Neg):
 
-            return (
-                "-"
-                + self._render(
-                    node.expression,
-                    25
-                )
-            )
+            result = "-" + self._render(node.expression, 25)
+            if parent_precedence > 25:
+                return r"\left(" + result + r"\right)"
+            return result
 
         # ---------------------------------------------
         # 函数调用

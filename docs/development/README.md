@@ -11,6 +11,7 @@
 | M1.2 LaTeX Printer | 已完成 | 用户提供全项目 16/16、0.22 秒；Work 改动前复核 16/16、0.24 秒 | [M1-02-latex-printer.md](M1-02-latex-printer.md) |
 | M1.3 Mathematical DSL Parser | 已完成 | 用户提供历史最终 pytest：42 项及 60 子测试通过、0.28 秒；当时报告记载 unittest 26/26、0.021 秒 | [M1-03-math-dsl-parser.md](M1-03-math-dsl-parser.md) |
 | M1.4 SymPy Adapter | 保守代数适配已完成 | 本次实测 unittest 47 项、0.528 秒；完整 pytest 63 项及 112 子测试通过、1.22 秒 | [M1-04-sympy-adapter.md](M1-04-sympy-adapter.md) |
+| M1.5 Model-to-AST Adapter | 保守只读适配完成；完整 Scarf 返回 partial | 本次实测 unittest 60 项、1.318 秒；完整 pytest 76 项及 118 子测试通过、2.06 秒 | [M1-05-model-adapter.md](M1-05-model-adapter.md) |
 
 M1.2 用户证据来自聊天“问候交流”（`6b17b269-6bf8-83ee-b1eb-6b565ffbac05`）及本次明确说明。缓存终端片段截断，0.22 秒按用户提供登记，不表示 Work 测得。
 历史 M1.2 文档保留当时“待本地验收”的原始内容，此索引补充最新验收事实。
@@ -32,3 +33,10 @@ M1.4 新增独立 `SympyAdapter` 和 21 个 unittest 方法，支持精确代数
 本次改动前复核为 42 项及 60 子测试通过、0.31 秒；用户提供 M1.3 的 0.28 秒与本次测量分别登记。
 M0、数据库/schema 与既有 M1 API 未由本阶段修改；用户自行清空的 functions/operators/provenance 三模块保留原状。
 阶段报告含显式映射、PowerShell 示例、首次失败与修复、限制和交接；本索引更新前备份见 `m1-04-originals/README.md.original`。
+
+M1.5 依据真实 M0 ModelSpec、版本列表及版本读取接口，新增独立 ModelToASTAdapter。
+复用现有 SymbolTable、EquationRecord、ExpressionRecord 和 AssumptionSpec；保留完整原始字段、项目/模型/版本、原始公式/LaTeX、来源字段与显式假设依赖。
+完整 Scarf factory 及真实 repository 临时 SQLite 集成测试覆盖缺字段、未知表达式、两版本来源和不支持项。
+未解释的自然语言假设、定义域、集合与 LaTeX 明确报告 partial/unsupported；不把 Bellman min 自动改为 inf。
+M0、数据库/schema、既有 M1 API 未修改，未接入 UI。最终模块/控制台入口与文档示例均实际执行；首轮临时目录权限失败及后续通过结果见阶段报告。
+索引更新前备份为 `m1-05-originals/README.md.original`；测试结果为 2026-12-13 本次实测，不代替此前历史证据。

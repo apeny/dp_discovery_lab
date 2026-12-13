@@ -1,0 +1,2 @@
+# Optional M1.4 algebra adapter; base requirements.txt remains unchanged.
+sympy==1.14.0

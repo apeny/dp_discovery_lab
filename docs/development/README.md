@@ -9,8 +9,8 @@
 | M1.0 AST 基础 | 已有实现 | 历史聊天记录用户提供 4/4、0.17 秒；本阶段未复现该历史快照 | 原专用阶段文档未找到 |
 | M1.1 JSON 与校验 | 已有实现 | 历史聊天用户提供 9/9、0.31 秒；本阶段旧回归套件包含相关测试 | 原专用阶段文档未找到 |
 | M1.2 LaTeX Printer | 已完成 | 用户提供全项目 16/16、0.22 秒；Work 改动前复核 16/16、0.24 秒 | [M1-02-latex-printer.md](M1-02-latex-printer.md) |
-| M1.3 Mathematical DSL Parser | 已完成 | Work 实测 unittest 26/26、0.021 秒；pytest 全项目 42 项及 60 子测试通过、0.28 秒 | [M1-03-math-dsl-parser.md](M1-03-math-dsl-parser.md) |
-| M1.4 SymPy Adapter | 计划中 | 未测试 | 尚未创建 |
+| M1.3 Mathematical DSL Parser | 已完成 | 用户提供历史最终 pytest：42 项及 60 子测试通过、0.28 秒；当时报告记载 unittest 26/26、0.021 秒 | [M1-03-math-dsl-parser.md](M1-03-math-dsl-parser.md) |
+| M1.4 SymPy Adapter | 保守代数适配已完成 | 本次实测 unittest 47 项、0.528 秒；完整 pytest 63 项及 112 子测试通过、1.22 秒 | [M1-04-sympy-adapter.md](M1-04-sympy-adapter.md) |
 
 M1.2 用户证据来自聊天“问候交流”（`6b17b269-6bf8-83ee-b1eb-6b565ffbac05`）及本次明确说明。缓存终端片段截断，0.22 秒按用户提供登记，不表示 Work 测得。
 历史 M1.2 文档保留当时“待本地验收”的原始内容，此索引补充最新验收事实。
@@ -25,3 +25,10 @@ Set-Location 'D:\Projects\dp_discovery_lab'
 ```
 
 全项目验收以 pytest 为准：既有 16 项为 pytest 函数，不会由 unittest discover 收集。后续每阶段同步维护任务、实现说明、功能用法及实测证据。
+
+M1.4 新增独立 `SympyAdapter` 和 21 个 unittest 方法，支持精确代数双向转换、化简、展开、因式分解及一至三阶代数求导。
+特殊算子（包括 Scarf 期望）明确拒绝；等价只在受限代数差精确化简为零时返回 equal，其余 unknown/unsupported。
+完整注册表、定义域和假设元数据与来源链随结果保留；不推断凸性或随机恒等式。SymPy 1.14.0 为延迟加载的可选依赖，见 `requirements-sympy.txt`。
+本次改动前复核为 42 项及 60 子测试通过、0.31 秒；用户提供 M1.3 的 0.28 秒与本次测量分别登记。
+M0、数据库/schema 与既有 M1 API 未由本阶段修改；用户自行清空的 functions/operators/provenance 三模块保留原状。
+阶段报告含显式映射、PowerShell 示例、首次失败与修复、限制和交接；本索引更新前备份见 `m1-04-originals/README.md.original`。

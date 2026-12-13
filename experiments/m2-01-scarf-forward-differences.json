@@ -1,0 +1,2035 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "edd7cab8-3a5c-47c2-b9ed-4685d24da7ba",
+  "created_at": "2026-12-13T08:13:47.532221Z",
+  "source_reference": "math_representation.scarf_examples.build_auxiliary_equation:E02.relation.right",
+  "source_equation": {
+    "equation_id": "E02",
+    "name": "Scarf Auxiliary Function",
+    "relation": {
+      "node_id": "be504c1ad68e",
+      "kind": "relation",
+      "left": {
+        "node_id": "31dc0de7fb89",
+        "kind": "function_call",
+        "function_id": "G",
+        "arguments": [
+          {
+            "node_id": "e92acd0ee46d",
+            "kind": "symbol",
+            "symbol_id": "n"
+          },
+          {
+            "node_id": "25e27a5d0fd4",
+            "kind": "symbol",
+            "symbol_id": "y"
+          }
+        ]
+      },
+      "op": "=",
+      "right": {
+        "node_id": "f809605dd07f",
+        "kind": "add",
+        "terms": [
+          {
+            "node_id": "ceb1be5550c1",
+            "kind": "mul",
+            "factors": [
+              {
+                "node_id": "bd09d74b58fb",
+                "kind": "symbol",
+                "symbol_id": "c"
+              },
+              {
+                "node_id": "25e27a5d0fd4",
+                "kind": "symbol",
+                "symbol_id": "y"
+              }
+            ]
+          },
+          {
+            "node_id": "43bcf6e9617f",
+            "kind": "function_call",
+            "function_id": "L",
+            "arguments": [
+              {
+                "node_id": "25e27a5d0fd4",
+                "kind": "symbol",
+                "symbol_id": "y"
+              }
+            ]
+          },
+          {
+            "node_id": "82252db327e6",
+            "kind": "mul",
+            "factors": [
+              {
+                "node_id": "4fbd4a3f4f7a",
+                "kind": "symbol",
+                "symbol_id": "alpha"
+              },
+              {
+                "node_id": "7661fe5877b5",
+                "kind": "expectation",
+                "integrand": {
+                  "node_id": "b5d4b23609b3",
+                  "kind": "function_call",
+                  "function_id": "V",
+                  "arguments": [
+                    {
+                      "node_id": "111b85785158",
+                      "kind": "sub",
+                      "left": {
+                        "node_id": "e92acd0ee46d",
+                        "kind": "symbol",
+                        "symbol_id": "n"
+                      },
+                      "right": {
+                        "node_id": "76f313a45a12",
+                        "kind": "number",
+                        "value": "1"
+                      }
+                    },
+                    {
+                      "node_id": "f7d897c368e0",
+                      "kind": "sub",
+                      "left": {
+                        "node_id": "25e27a5d0fd4",
+                        "kind": "symbol",
+                        "symbol_id": "y"
+                      },
+                      "right": {
+                        "node_id": "559d8f7649d3",
+                        "kind": "symbol",
+                        "symbol_id": "D"
+                      }
+                    }
+                  ]
+                },
+                "random_variable_id": "D",
+                "distribution_id": "mu_D"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_text": null,
+    "raw_latex": "G_n(y)=cy+L(y)+\\alpha E[V_{n-1}(y-D)]",
+    "assumption_ids": [
+      "A03",
+      "A05",
+      "A06"
+    ],
+    "model_version_id": null
+  },
+  "original": {
+    "expression_id": "E02.rhs",
+    "name": "Scarf Auxiliary Function",
+    "ast": {
+      "node_id": "f809605dd07f",
+      "kind": "add",
+      "terms": [
+        {
+          "node_id": "ceb1be5550c1",
+          "kind": "mul",
+          "factors": [
+            {
+              "node_id": "bd09d74b58fb",
+              "kind": "symbol",
+              "symbol_id": "c"
+            },
+            {
+              "node_id": "25e27a5d0fd4",
+              "kind": "symbol",
+              "symbol_id": "y"
+            }
+          ]
+        },
+        {
+          "node_id": "43bcf6e9617f",
+          "kind": "function_call",
+          "function_id": "L",
+          "arguments": [
+            {
+              "node_id": "25e27a5d0fd4",
+              "kind": "symbol",
+              "symbol_id": "y"
+            }
+          ]
+        },
+        {
+          "node_id": "82252db327e6",
+          "kind": "mul",
+          "factors": [
+            {
+              "node_id": "4fbd4a3f4f7a",
+              "kind": "symbol",
+              "symbol_id": "alpha"
+            },
+            {
+              "node_id": "7661fe5877b5",
+              "kind": "expectation",
+              "integrand": {
+                "node_id": "b5d4b23609b3",
+                "kind": "function_call",
+                "function_id": "V",
+                "arguments": [
+                  {
+                    "node_id": "111b85785158",
+                    "kind": "sub",
+                    "left": {
+                      "node_id": "e92acd0ee46d",
+                      "kind": "symbol",
+                      "symbol_id": "n"
+                    },
+                    "right": {
+                      "node_id": "76f313a45a12",
+                      "kind": "number",
+                      "value": "1"
+                    }
+                  },
+                  {
+                    "node_id": "f7d897c368e0",
+                    "kind": "sub",
+                    "left": {
+                      "node_id": "25e27a5d0fd4",
+                      "kind": "symbol",
+                      "symbol_id": "y"
+                    },
+                    "right": {
+                      "node_id": "559d8f7649d3",
+                      "kind": "symbol",
+                      "symbol_id": "D"
+                    }
+                  }
+                ]
+              },
+              "random_variable_id": "D",
+              "distribution_id": "mu_D"
+            }
+          ]
+        }
+      ]
+    },
+    "raw_text": null,
+    "raw_latex": null,
+    "display_latex": "c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]",
+    "project_id": "demo-scarf-project",
+    "model_id": "demo-scarf-inventory",
+    "model_version_id": "scarf-ast-fixture-v1",
+    "source_kind": "m1_scarf_fixture",
+    "parent_expression_ids": [],
+    "transformation_rule_id": null,
+    "assumption_ids": [
+      "A03",
+      "A05",
+      "A06"
+    ]
+  },
+  "registry": {
+    "symbols": [
+      {
+        "symbol_id": "x",
+        "name": "x",
+        "role": "state",
+        "domain": "real",
+        "description": "当前库存水平"
+      },
+      {
+        "symbol_id": "y",
+        "name": "y",
+        "role": "decision",
+        "domain": "real",
+        "description": "订货后的库存水平"
+      },
+      {
+        "symbol_id": "n",
+        "name": "n",
+        "role": "time_index",
+        "domain": "nonnegative_integer",
+        "description": "剩余规划期数"
+      },
+      {
+        "symbol_id": "D",
+        "name": "D",
+        "role": "random",
+        "domain": "nonnegative_real",
+        "description": "随机需求"
+      },
+      {
+        "symbol_id": "K",
+        "name": "K",
+        "role": "parameter",
+        "domain": "positive_real",
+        "description": "固定订货成本"
+      },
+      {
+        "symbol_id": "c",
+        "name": "c",
+        "role": "parameter",
+        "domain": "nonnegative_real",
+        "description": "单位订货成本"
+      },
+      {
+        "symbol_id": "alpha",
+        "name": "alpha",
+        "role": "parameter",
+        "domain": "open_unit_interval",
+        "description": "折现因子"
+      },
+      {
+        "symbol_id": "h",
+        "name": "h",
+        "role": "parameter",
+        "domain": "positive_real",
+        "description": "差分步长"
+      }
+    ],
+    "functions": [
+      {
+        "function_id": "V",
+        "name": "V",
+        "argument_symbol_ids": [
+          "n",
+          "x"
+        ],
+        "description": "价值函数",
+        "latex_name": "V",
+        "index_argument_count": 1
+      },
+      {
+        "function_id": "G",
+        "name": "G",
+        "argument_symbol_ids": [
+          "n",
+          "y"
+        ],
+        "description": "辅助函数",
+        "latex_name": "G",
+        "index_argument_count": 1
+      },
+      {
+        "function_id": "L",
+        "name": "L",
+        "argument_symbol_ids": [
+          "y"
+        ],
+        "description": "单期库存成本",
+        "latex_name": "L",
+        "index_argument_count": 0
+      }
+    ],
+    "distributions": [
+      {
+        "distribution_id": "mu_D",
+        "random_variable_id": "D",
+        "support": "nonnegative_real",
+        "temporal_structure": "iid"
+      }
+    ],
+    "assumptions": [
+      {
+        "assumption_id": "A01",
+        "predicate": "positive",
+        "subject_id": "K",
+        "parameters": {},
+        "description": "K > 0",
+        "status": "assumed"
+      },
+      {
+        "assumption_id": "A02",
+        "predicate": "nonnegative",
+        "subject_id": "c",
+        "parameters": {},
+        "description": "c >= 0",
+        "status": "assumed"
+      },
+      {
+        "assumption_id": "A03",
+        "predicate": "open_unit_interval",
+        "subject_id": "alpha",
+        "parameters": {},
+        "description": "0 < alpha < 1",
+        "status": "assumed"
+      },
+      {
+        "assumption_id": "A04",
+        "predicate": "nonnegative",
+        "subject_id": "D",
+        "parameters": {},
+        "description": "D >= 0",
+        "status": "assumed"
+      },
+      {
+        "assumption_id": "A05",
+        "predicate": "convex",
+        "subject_id": "L",
+        "parameters": {},
+        "description": "L(y) is convex",
+        "status": "assumed"
+      },
+      {
+        "assumption_id": "A06",
+        "predicate": "finite_expectation",
+        "subject_id": "V",
+        "parameters": {},
+        "description": "相关期望有限",
+        "status": "assumed"
+      }
+    ]
+  },
+  "results": [
+    {
+      "operation": "forward_difference",
+      "parameters": {
+        "order": 1,
+        "variable_id": "y",
+        "step": {
+          "node_id": "95432d532c6f",
+          "kind": "symbol",
+          "symbol_id": "h"
+        },
+        "expectation_policy": "keep_separate"
+      },
+      "required_conditions": [
+        {
+          "code": "shifted_domain",
+          "statement": "The source is defined and finite at y + j*(h), j = 0..1.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_positive_step",
+          "statement": "h is finite, positive and held fixed across all shifts.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_law_and_integrability",
+          "statement": "mu_D is held fixed with respect to y. Each integrand at j = 0..1 is integrable under that law.",
+          "source_node_id": "7661fe5877b5",
+          "random_variable_id": "D",
+          "distribution_id": "mu_D"
+        }
+      ],
+      "operator_form": {
+        "expression_id": "f4ba4a1d-497a-448a-93c6-978d3e878182",
+        "name": "Scarf Auxiliary Function (operator)",
+        "ast": {
+          "node_id": "c1bbcd60552c",
+          "kind": "difference",
+          "expression": {
+            "node_id": "cb316eb3f61c",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "a460ef385c12",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "fe0fa8cabf38",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "b04a65bba645",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "62b0376d7d5b",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "bcef21554432",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "1f0624e84737",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "3205b02eea95",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "8d9ca0086059",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "016e21a3d0fc",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "7451d5330f8f",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "0d501872132a",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "0a1b589c7e3f",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "86d066e0e4ed",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "52d55922279d",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          "right": {
+                            "node_id": "b0c791683c66",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          },
+          "variable_id": "y",
+          "step": {
+            "node_id": "869aa7f7a56a",
+            "kind": "symbol",
+            "symbol_id": "h"
+          },
+          "order": 1
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "\\Delta_{h,y}\\left[c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]\\right]",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "E02.rhs"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      },
+      "expanded_form": {
+        "expression_id": "2aeef1e3-1c25-4920-95c4-dc02924dd63e",
+        "name": "Scarf Auxiliary Function (expanded)",
+        "ast": {
+          "node_id": "5f23e5987241",
+          "kind": "sub",
+          "left": {
+            "node_id": "9e254c4d27fe",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "5c21fa7c045f",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "ae354cc7ad4d",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "9b70958a13c5",
+                    "kind": "add",
+                    "terms": [
+                      {
+                        "node_id": "49cf2550a747",
+                        "kind": "symbol",
+                        "symbol_id": "y"
+                      },
+                      {
+                        "node_id": "abc33ef12c03",
+                        "kind": "symbol",
+                        "symbol_id": "h"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "node_id": "a766869885af",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "01375f5c0180",
+                    "kind": "add",
+                    "terms": [
+                      {
+                        "node_id": "34ead0b2e875",
+                        "kind": "symbol",
+                        "symbol_id": "y"
+                      },
+                      {
+                        "node_id": "f70440c64f42",
+                        "kind": "symbol",
+                        "symbol_id": "h"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "node_id": "124429731b5a",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "9122f2ab2e08",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "b53aec608448",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "c412f4c466c3",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "89d2c1f7638b",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "7abf424b8e62",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "5ecfa22180e1",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "663c0a4cd7eb",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "c202663ee9b6",
+                            "kind": "add",
+                            "terms": [
+                              {
+                                "node_id": "0368484ac004",
+                                "kind": "symbol",
+                                "symbol_id": "y"
+                              },
+                              {
+                                "node_id": "3f83c5590e59",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          },
+                          "right": {
+                            "node_id": "46e0488ee180",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          },
+          "right": {
+            "node_id": "1eab36402f9d",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "3669d2947372",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "b363bcb2dbe7",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "7576d3a00b3a",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "81522654f3f0",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "14079df26158",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "83187d714a72",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "d9d638df53c3",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "ec967230075b",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "f32fc6921229",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "fe4656840e50",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "69fd5a5edf1b",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "cdea2d6a6459",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "c9a2ba9be379",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "25f22c28dde4",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          "right": {
+                            "node_id": "61763936dce9",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "c\\,\\left(y + h\\right) + L\\left(y + h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + h - D\\right)\\right] - \\left(c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]\\right)",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "f4ba4a1d-497a-448a-93c6-978d3e878182"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      }
+    },
+    {
+      "operation": "forward_difference",
+      "parameters": {
+        "order": 2,
+        "variable_id": "y",
+        "step": {
+          "node_id": "0427055d0999",
+          "kind": "symbol",
+          "symbol_id": "h"
+        },
+        "expectation_policy": "keep_separate"
+      },
+      "required_conditions": [
+        {
+          "code": "shifted_domain",
+          "statement": "The source is defined and finite at y + j*(h), j = 0..2.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_positive_step",
+          "statement": "h is finite, positive and held fixed across all shifts.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_law_and_integrability",
+          "statement": "mu_D is held fixed with respect to y. Each integrand at j = 0..2 is integrable under that law.",
+          "source_node_id": "7661fe5877b5",
+          "random_variable_id": "D",
+          "distribution_id": "mu_D"
+        }
+      ],
+      "operator_form": {
+        "expression_id": "6cdfe18d-1a74-4d6c-aa03-d54b90e1084a",
+        "name": "Scarf Auxiliary Function (operator)",
+        "ast": {
+          "node_id": "cd475c5dd060",
+          "kind": "difference",
+          "expression": {
+            "node_id": "68972e74aae8",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "029b7eefdf93",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "35738f163730",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "17daba37a160",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "8cdb3d5e36f8",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "e4e32bf49e96",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "b4dee486281f",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "6dee81a90cb4",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "365677d8f4e1",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "aeb5c78cf7ac",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "6d920e79a3f0",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "058d6628581a",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "849ffb6aea99",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "01d57e2e48cb",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "3e05e5eb98da",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          "right": {
+                            "node_id": "ccd7b315e45d",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          },
+          "variable_id": "y",
+          "step": {
+            "node_id": "de86ce027ffd",
+            "kind": "symbol",
+            "symbol_id": "h"
+          },
+          "order": 2
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "\\Delta_{h,y}^{2}\\left[c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]\\right]",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "E02.rhs"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      },
+      "expanded_form": {
+        "expression_id": "eac7cd29-0ad1-42fb-8964-1f2e3adf2ed2",
+        "name": "Scarf Auxiliary Function (expanded)",
+        "ast": {
+          "node_id": "4384f0e8edce",
+          "kind": "add",
+          "terms": [
+            {
+              "node_id": "f513fac23214",
+              "kind": "sub",
+              "left": {
+                "node_id": "d832b4ca5cf5",
+                "kind": "add",
+                "terms": [
+                  {
+                    "node_id": "3d5908c806a2",
+                    "kind": "mul",
+                    "factors": [
+                      {
+                        "node_id": "d223a3d3244f",
+                        "kind": "symbol",
+                        "symbol_id": "c"
+                      },
+                      {
+                        "node_id": "6c33eb4dd72b",
+                        "kind": "add",
+                        "terms": [
+                          {
+                            "node_id": "88824044cbdd",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          {
+                            "node_id": "f8254ed42fdb",
+                            "kind": "mul",
+                            "factors": [
+                              {
+                                "node_id": "bc879b580b6c",
+                                "kind": "number",
+                                "value": "2"
+                              },
+                              {
+                                "node_id": "9a620e228755",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "node_id": "c8b8777addd1",
+                    "kind": "function_call",
+                    "function_id": "L",
+                    "arguments": [
+                      {
+                        "node_id": "17f7e98524c2",
+                        "kind": "add",
+                        "terms": [
+                          {
+                            "node_id": "e802ebe6de12",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          {
+                            "node_id": "cd564908804c",
+                            "kind": "mul",
+                            "factors": [
+                              {
+                                "node_id": "065a84a0ddab",
+                                "kind": "number",
+                                "value": "2"
+                              },
+                              {
+                                "node_id": "c21af555a28c",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "node_id": "cedc2193b98d",
+                    "kind": "mul",
+                    "factors": [
+                      {
+                        "node_id": "3a2ad45f1690",
+                        "kind": "symbol",
+                        "symbol_id": "alpha"
+                      },
+                      {
+                        "node_id": "c67f0d27c1f3",
+                        "kind": "expectation",
+                        "integrand": {
+                          "node_id": "8b8e009a4fb2",
+                          "kind": "function_call",
+                          "function_id": "V",
+                          "arguments": [
+                            {
+                              "node_id": "26692afbc783",
+                              "kind": "sub",
+                              "left": {
+                                "node_id": "90fba852410a",
+                                "kind": "symbol",
+                                "symbol_id": "n"
+                              },
+                              "right": {
+                                "node_id": "ab10b1b71ee3",
+                                "kind": "number",
+                                "value": "1"
+                              }
+                            },
+                            {
+                              "node_id": "72f665c131f4",
+                              "kind": "sub",
+                              "left": {
+                                "node_id": "77516e9eaef7",
+                                "kind": "add",
+                                "terms": [
+                                  {
+                                    "node_id": "a70c0313210f",
+                                    "kind": "symbol",
+                                    "symbol_id": "y"
+                                  },
+                                  {
+                                    "node_id": "b31a8731b573",
+                                    "kind": "mul",
+                                    "factors": [
+                                      {
+                                        "node_id": "18fdc5841205",
+                                        "kind": "number",
+                                        "value": "2"
+                                      },
+                                      {
+                                        "node_id": "f848e7a98aba",
+                                        "kind": "symbol",
+                                        "symbol_id": "h"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              "right": {
+                                "node_id": "6eb4994fc5fa",
+                                "kind": "symbol",
+                                "symbol_id": "D"
+                              }
+                            }
+                          ]
+                        },
+                        "random_variable_id": "D",
+                        "distribution_id": "mu_D"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "right": {
+                "node_id": "c0bf0e128600",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "efd5a304626d",
+                    "kind": "number",
+                    "value": "2"
+                  },
+                  {
+                    "node_id": "8b489c444751",
+                    "kind": "add",
+                    "terms": [
+                      {
+                        "node_id": "9d35016d6e33",
+                        "kind": "mul",
+                        "factors": [
+                          {
+                            "node_id": "aef0d1c3228f",
+                            "kind": "symbol",
+                            "symbol_id": "c"
+                          },
+                          {
+                            "node_id": "738b66039010",
+                            "kind": "add",
+                            "terms": [
+                              {
+                                "node_id": "093c4a6e52e7",
+                                "kind": "symbol",
+                                "symbol_id": "y"
+                              },
+                              {
+                                "node_id": "fd10cf0718f7",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "node_id": "655e0385e940",
+                        "kind": "function_call",
+                        "function_id": "L",
+                        "arguments": [
+                          {
+                            "node_id": "da1781420291",
+                            "kind": "add",
+                            "terms": [
+                              {
+                                "node_id": "df38a29f4461",
+                                "kind": "symbol",
+                                "symbol_id": "y"
+                              },
+                              {
+                                "node_id": "3dfab5847cfc",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "node_id": "cdf196f70dec",
+                        "kind": "mul",
+                        "factors": [
+                          {
+                            "node_id": "d13ce3c8c69e",
+                            "kind": "symbol",
+                            "symbol_id": "alpha"
+                          },
+                          {
+                            "node_id": "0b353bbabd96",
+                            "kind": "expectation",
+                            "integrand": {
+                              "node_id": "f9c58d6da411",
+                              "kind": "function_call",
+                              "function_id": "V",
+                              "arguments": [
+                                {
+                                  "node_id": "d2cfffc21838",
+                                  "kind": "sub",
+                                  "left": {
+                                    "node_id": "6d56fc5cbdc0",
+                                    "kind": "symbol",
+                                    "symbol_id": "n"
+                                  },
+                                  "right": {
+                                    "node_id": "8988cd711826",
+                                    "kind": "number",
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "node_id": "98e68ee58a1b",
+                                  "kind": "sub",
+                                  "left": {
+                                    "node_id": "75ac4d6821fb",
+                                    "kind": "add",
+                                    "terms": [
+                                      {
+                                        "node_id": "8cd912a65aa7",
+                                        "kind": "symbol",
+                                        "symbol_id": "y"
+                                      },
+                                      {
+                                        "node_id": "50f31e7c846e",
+                                        "kind": "symbol",
+                                        "symbol_id": "h"
+                                      }
+                                    ]
+                                  },
+                                  "right": {
+                                    "node_id": "a829358ba19c",
+                                    "kind": "symbol",
+                                    "symbol_id": "D"
+                                  }
+                                }
+                              ]
+                            },
+                            "random_variable_id": "D",
+                            "distribution_id": "mu_D"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "node_id": "bab3f04cb2ac",
+              "kind": "add",
+              "terms": [
+                {
+                  "node_id": "949480bb8dfd",
+                  "kind": "mul",
+                  "factors": [
+                    {
+                      "node_id": "486092901ed2",
+                      "kind": "symbol",
+                      "symbol_id": "c"
+                    },
+                    {
+                      "node_id": "876dbf8414ae",
+                      "kind": "symbol",
+                      "symbol_id": "y"
+                    }
+                  ]
+                },
+                {
+                  "node_id": "90aa8f54e9f2",
+                  "kind": "function_call",
+                  "function_id": "L",
+                  "arguments": [
+                    {
+                      "node_id": "c44411b734ca",
+                      "kind": "symbol",
+                      "symbol_id": "y"
+                    }
+                  ]
+                },
+                {
+                  "node_id": "71e907484c1d",
+                  "kind": "mul",
+                  "factors": [
+                    {
+                      "node_id": "0cd6ebe73863",
+                      "kind": "symbol",
+                      "symbol_id": "alpha"
+                    },
+                    {
+                      "node_id": "5534186c5e01",
+                      "kind": "expectation",
+                      "integrand": {
+                        "node_id": "6249cecead45",
+                        "kind": "function_call",
+                        "function_id": "V",
+                        "arguments": [
+                          {
+                            "node_id": "f7d3d1426574",
+                            "kind": "sub",
+                            "left": {
+                              "node_id": "7a200fe11d93",
+                              "kind": "symbol",
+                              "symbol_id": "n"
+                            },
+                            "right": {
+                              "node_id": "a3ada4103026",
+                              "kind": "number",
+                              "value": "1"
+                            }
+                          },
+                          {
+                            "node_id": "860f48ced590",
+                            "kind": "sub",
+                            "left": {
+                              "node_id": "ad8a76a3a466",
+                              "kind": "symbol",
+                              "symbol_id": "y"
+                            },
+                            "right": {
+                              "node_id": "2f4381798d77",
+                              "kind": "symbol",
+                              "symbol_id": "D"
+                            }
+                          }
+                        ]
+                      },
+                      "random_variable_id": "D",
+                      "distribution_id": "mu_D"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "c\\,\\left(y + 2\\,h\\right) + L\\left(y + 2\\,h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + 2\\,h - D\\right)\\right] - 2\\,\\left(c\\,\\left(y + h\\right) + L\\left(y + h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + h - D\\right)\\right]\\right) + c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "6cdfe18d-1a74-4d6c-aa03-d54b90e1084a"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      }
+    },
+    {
+      "operation": "forward_difference",
+      "parameters": {
+        "order": 3,
+        "variable_id": "y",
+        "step": {
+          "node_id": "57c37e95c33c",
+          "kind": "symbol",
+          "symbol_id": "h"
+        },
+        "expectation_policy": "keep_separate"
+      },
+      "required_conditions": [
+        {
+          "code": "shifted_domain",
+          "statement": "The source is defined and finite at y + j*(h), j = 0..3.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_positive_step",
+          "statement": "h is finite, positive and held fixed across all shifts.",
+          "source_node_id": null,
+          "random_variable_id": null,
+          "distribution_id": null
+        },
+        {
+          "code": "fixed_law_and_integrability",
+          "statement": "mu_D is held fixed with respect to y. Each integrand at j = 0..3 is integrable under that law.",
+          "source_node_id": "7661fe5877b5",
+          "random_variable_id": "D",
+          "distribution_id": "mu_D"
+        }
+      ],
+      "operator_form": {
+        "expression_id": "738c224b-6d83-4bba-8fb7-9e5d437f2024",
+        "name": "Scarf Auxiliary Function (operator)",
+        "ast": {
+          "node_id": "5838dec1d18e",
+          "kind": "difference",
+          "expression": {
+            "node_id": "1be40114289f",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "e3ed2bbe043c",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "f914deb63a68",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "a6f76e2d34c7",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "7be3790a9e01",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "352bcf9c967c",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "37ea52dd7143",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "d6a85eb8e2df",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "c6796a3ba21e",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "548b77e0eb50",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "92c0d67e0de8",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "b8d1c4f3b634",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "cf8cfa7373eb",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "4d9152a175b9",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "48d1717d43eb",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          "right": {
+                            "node_id": "03a48526a281",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          },
+          "variable_id": "y",
+          "step": {
+            "node_id": "438132638993",
+            "kind": "symbol",
+            "symbol_id": "h"
+          },
+          "order": 3
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "\\Delta_{h,y}^{3}\\left[c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]\\right]",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "E02.rhs"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      },
+      "expanded_form": {
+        "expression_id": "24deb99a-7d96-4d06-a442-489811b7fc56",
+        "name": "Scarf Auxiliary Function (expanded)",
+        "ast": {
+          "node_id": "655dd4ee4f54",
+          "kind": "sub",
+          "left": {
+            "node_id": "de7b8d8c7fab",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "3eca3a0f8392",
+                "kind": "sub",
+                "left": {
+                  "node_id": "7f22d232d006",
+                  "kind": "add",
+                  "terms": [
+                    {
+                      "node_id": "3f52a597f34e",
+                      "kind": "mul",
+                      "factors": [
+                        {
+                          "node_id": "fbe83642cea7",
+                          "kind": "symbol",
+                          "symbol_id": "c"
+                        },
+                        {
+                          "node_id": "556083e0ccf4",
+                          "kind": "add",
+                          "terms": [
+                            {
+                              "node_id": "cb154fb1f3de",
+                              "kind": "symbol",
+                              "symbol_id": "y"
+                            },
+                            {
+                              "node_id": "3997c1ccf818",
+                              "kind": "mul",
+                              "factors": [
+                                {
+                                  "node_id": "200db6594460",
+                                  "kind": "number",
+                                  "value": "3"
+                                },
+                                {
+                                  "node_id": "1fc634291656",
+                                  "kind": "symbol",
+                                  "symbol_id": "h"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node_id": "1b096ea1fa1a",
+                      "kind": "function_call",
+                      "function_id": "L",
+                      "arguments": [
+                        {
+                          "node_id": "7bdc459dcec6",
+                          "kind": "add",
+                          "terms": [
+                            {
+                              "node_id": "b73239401d83",
+                              "kind": "symbol",
+                              "symbol_id": "y"
+                            },
+                            {
+                              "node_id": "64ee1e3b31e7",
+                              "kind": "mul",
+                              "factors": [
+                                {
+                                  "node_id": "331cc82cd687",
+                                  "kind": "number",
+                                  "value": "3"
+                                },
+                                {
+                                  "node_id": "1698c4eebecf",
+                                  "kind": "symbol",
+                                  "symbol_id": "h"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "node_id": "a8c1d60d161c",
+                      "kind": "mul",
+                      "factors": [
+                        {
+                          "node_id": "463b251e4ff8",
+                          "kind": "symbol",
+                          "symbol_id": "alpha"
+                        },
+                        {
+                          "node_id": "c9b30584a015",
+                          "kind": "expectation",
+                          "integrand": {
+                            "node_id": "fdb060bcc037",
+                            "kind": "function_call",
+                            "function_id": "V",
+                            "arguments": [
+                              {
+                                "node_id": "60550e4e5bdc",
+                                "kind": "sub",
+                                "left": {
+                                  "node_id": "e246f1f44327",
+                                  "kind": "symbol",
+                                  "symbol_id": "n"
+                                },
+                                "right": {
+                                  "node_id": "8556cc60d1a4",
+                                  "kind": "number",
+                                  "value": "1"
+                                }
+                              },
+                              {
+                                "node_id": "b4c89864e694",
+                                "kind": "sub",
+                                "left": {
+                                  "node_id": "3ba8bec92666",
+                                  "kind": "add",
+                                  "terms": [
+                                    {
+                                      "node_id": "40461004dd60",
+                                      "kind": "symbol",
+                                      "symbol_id": "y"
+                                    },
+                                    {
+                                      "node_id": "4f599c125d2c",
+                                      "kind": "mul",
+                                      "factors": [
+                                        {
+                                          "node_id": "d881ede33f13",
+                                          "kind": "number",
+                                          "value": "3"
+                                        },
+                                        {
+                                          "node_id": "a461201b25a8",
+                                          "kind": "symbol",
+                                          "symbol_id": "h"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                "right": {
+                                  "node_id": "663089e88299",
+                                  "kind": "symbol",
+                                  "symbol_id": "D"
+                                }
+                              }
+                            ]
+                          },
+                          "random_variable_id": "D",
+                          "distribution_id": "mu_D"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "right": {
+                  "node_id": "2ee820da709f",
+                  "kind": "mul",
+                  "factors": [
+                    {
+                      "node_id": "1e925c3457f4",
+                      "kind": "number",
+                      "value": "3"
+                    },
+                    {
+                      "node_id": "ec52589a09db",
+                      "kind": "add",
+                      "terms": [
+                        {
+                          "node_id": "f2eefad66a95",
+                          "kind": "mul",
+                          "factors": [
+                            {
+                              "node_id": "f27ed6cb6c8b",
+                              "kind": "symbol",
+                              "symbol_id": "c"
+                            },
+                            {
+                              "node_id": "3acdf90704c5",
+                              "kind": "add",
+                              "terms": [
+                                {
+                                  "node_id": "16cb68b86f47",
+                                  "kind": "symbol",
+                                  "symbol_id": "y"
+                                },
+                                {
+                                  "node_id": "d56f852a62c7",
+                                  "kind": "mul",
+                                  "factors": [
+                                    {
+                                      "node_id": "3756c84115ae",
+                                      "kind": "number",
+                                      "value": "2"
+                                    },
+                                    {
+                                      "node_id": "f3030918ed4f",
+                                      "kind": "symbol",
+                                      "symbol_id": "h"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node_id": "a508bbcd6923",
+                          "kind": "function_call",
+                          "function_id": "L",
+                          "arguments": [
+                            {
+                              "node_id": "846ea2422796",
+                              "kind": "add",
+                              "terms": [
+                                {
+                                  "node_id": "606c5157737d",
+                                  "kind": "symbol",
+                                  "symbol_id": "y"
+                                },
+                                {
+                                  "node_id": "557d4845911b",
+                                  "kind": "mul",
+                                  "factors": [
+                                    {
+                                      "node_id": "fbc67d01ee5d",
+                                      "kind": "number",
+                                      "value": "2"
+                                    },
+                                    {
+                                      "node_id": "ebf9e8666e85",
+                                      "kind": "symbol",
+                                      "symbol_id": "h"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node_id": "f06cfd9b9c92",
+                          "kind": "mul",
+                          "factors": [
+                            {
+                              "node_id": "782af83d1c32",
+                              "kind": "symbol",
+                              "symbol_id": "alpha"
+                            },
+                            {
+                              "node_id": "ba6440f24457",
+                              "kind": "expectation",
+                              "integrand": {
+                                "node_id": "970e82ed7eb8",
+                                "kind": "function_call",
+                                "function_id": "V",
+                                "arguments": [
+                                  {
+                                    "node_id": "d1a0cbb7cd6f",
+                                    "kind": "sub",
+                                    "left": {
+                                      "node_id": "fef0173a3789",
+                                      "kind": "symbol",
+                                      "symbol_id": "n"
+                                    },
+                                    "right": {
+                                      "node_id": "816fa330c45f",
+                                      "kind": "number",
+                                      "value": "1"
+                                    }
+                                  },
+                                  {
+                                    "node_id": "a3014d32ed87",
+                                    "kind": "sub",
+                                    "left": {
+                                      "node_id": "78a9122241ff",
+                                      "kind": "add",
+                                      "terms": [
+                                        {
+                                          "node_id": "42cb18f4ed73",
+                                          "kind": "symbol",
+                                          "symbol_id": "y"
+                                        },
+                                        {
+                                          "node_id": "ae6d08eb5efa",
+                                          "kind": "mul",
+                                          "factors": [
+                                            {
+                                              "node_id": "cb6f5c2b74ba",
+                                              "kind": "number",
+                                              "value": "2"
+                                            },
+                                            {
+                                              "node_id": "8274351c0e5b",
+                                              "kind": "symbol",
+                                              "symbol_id": "h"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    "right": {
+                                      "node_id": "a760cd444a20",
+                                      "kind": "symbol",
+                                      "symbol_id": "D"
+                                    }
+                                  }
+                                ]
+                              },
+                              "random_variable_id": "D",
+                              "distribution_id": "mu_D"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "node_id": "65d27d05b653",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "0846255fd6eb",
+                    "kind": "number",
+                    "value": "3"
+                  },
+                  {
+                    "node_id": "b36e23344ec3",
+                    "kind": "add",
+                    "terms": [
+                      {
+                        "node_id": "f8e2495e377a",
+                        "kind": "mul",
+                        "factors": [
+                          {
+                            "node_id": "ca98c59cd827",
+                            "kind": "symbol",
+                            "symbol_id": "c"
+                          },
+                          {
+                            "node_id": "68e9557a2e7d",
+                            "kind": "add",
+                            "terms": [
+                              {
+                                "node_id": "7c0f80690c1c",
+                                "kind": "symbol",
+                                "symbol_id": "y"
+                              },
+                              {
+                                "node_id": "cf76b10aca96",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "node_id": "2680163e9a90",
+                        "kind": "function_call",
+                        "function_id": "L",
+                        "arguments": [
+                          {
+                            "node_id": "ee57f439a5d9",
+                            "kind": "add",
+                            "terms": [
+                              {
+                                "node_id": "48563393e815",
+                                "kind": "symbol",
+                                "symbol_id": "y"
+                              },
+                              {
+                                "node_id": "6dcfc17ac457",
+                                "kind": "symbol",
+                                "symbol_id": "h"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "node_id": "ed19440c8bb6",
+                        "kind": "mul",
+                        "factors": [
+                          {
+                            "node_id": "368b57a792b1",
+                            "kind": "symbol",
+                            "symbol_id": "alpha"
+                          },
+                          {
+                            "node_id": "24ba5c10cba7",
+                            "kind": "expectation",
+                            "integrand": {
+                              "node_id": "63adcbf67182",
+                              "kind": "function_call",
+                              "function_id": "V",
+                              "arguments": [
+                                {
+                                  "node_id": "afe0788b3288",
+                                  "kind": "sub",
+                                  "left": {
+                                    "node_id": "387d0e1d85de",
+                                    "kind": "symbol",
+                                    "symbol_id": "n"
+                                  },
+                                  "right": {
+                                    "node_id": "d7fa3e345cb6",
+                                    "kind": "number",
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "node_id": "efbe3e998ab6",
+                                  "kind": "sub",
+                                  "left": {
+                                    "node_id": "9571f4b2adf4",
+                                    "kind": "add",
+                                    "terms": [
+                                      {
+                                        "node_id": "e0ca7fdc5bf5",
+                                        "kind": "symbol",
+                                        "symbol_id": "y"
+                                      },
+                                      {
+                                        "node_id": "61fe945a8a2d",
+                                        "kind": "symbol",
+                                        "symbol_id": "h"
+                                      }
+                                    ]
+                                  },
+                                  "right": {
+                                    "node_id": "4e8a28b4165c",
+                                    "kind": "symbol",
+                                    "symbol_id": "D"
+                                  }
+                                }
+                              ]
+                            },
+                            "random_variable_id": "D",
+                            "distribution_id": "mu_D"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "right": {
+            "node_id": "ab20f4059f7f",
+            "kind": "add",
+            "terms": [
+              {
+                "node_id": "87b17ccea909",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "adb242882afe",
+                    "kind": "symbol",
+                    "symbol_id": "c"
+                  },
+                  {
+                    "node_id": "26fd0ee6fa8e",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "095749aea6d0",
+                "kind": "function_call",
+                "function_id": "L",
+                "arguments": [
+                  {
+                    "node_id": "a23f0d4f8a4a",
+                    "kind": "symbol",
+                    "symbol_id": "y"
+                  }
+                ]
+              },
+              {
+                "node_id": "fd9b6463418f",
+                "kind": "mul",
+                "factors": [
+                  {
+                    "node_id": "643e69e330e7",
+                    "kind": "symbol",
+                    "symbol_id": "alpha"
+                  },
+                  {
+                    "node_id": "4dac43c17e85",
+                    "kind": "expectation",
+                    "integrand": {
+                      "node_id": "54fbacb22eb4",
+                      "kind": "function_call",
+                      "function_id": "V",
+                      "arguments": [
+                        {
+                          "node_id": "15e502dc677f",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "a0705a72c067",
+                            "kind": "symbol",
+                            "symbol_id": "n"
+                          },
+                          "right": {
+                            "node_id": "64ffae08b5cb",
+                            "kind": "number",
+                            "value": "1"
+                          }
+                        },
+                        {
+                          "node_id": "1100a8b5a912",
+                          "kind": "sub",
+                          "left": {
+                            "node_id": "a4a892d2448c",
+                            "kind": "symbol",
+                            "symbol_id": "y"
+                          },
+                          "right": {
+                            "node_id": "09f38092f1a2",
+                            "kind": "symbol",
+                            "symbol_id": "D"
+                          }
+                        }
+                      ]
+                    },
+                    "random_variable_id": "D",
+                    "distribution_id": "mu_D"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "raw_text": null,
+        "raw_latex": null,
+        "display_latex": "c\\,\\left(y + 3\\,h\\right) + L\\left(y + 3\\,h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + 3\\,h - D\\right)\\right] - 3\\,\\left(c\\,\\left(y + 2\\,h\\right) + L\\left(y + 2\\,h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + 2\\,h - D\\right)\\right]\\right) + 3\\,\\left(c\\,\\left(y + h\\right) + L\\left(y + h\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y + h - D\\right)\\right]\\right) - \\left(c\\,y + L\\left(y\\right) + \\alpha\\,\\mathbb{E}_{D\\sim\\mu_{D}}\\left[V_{n - 1}\\left(y - D\\right)\\right]\\right)",
+        "project_id": "demo-scarf-project",
+        "model_id": "demo-scarf-inventory",
+        "model_version_id": "scarf-ast-fixture-v1",
+        "source_kind": "transformation",
+        "parent_expression_ids": [
+          "738c224b-6d83-4bba-8fb7-9e5d437f2024"
+        ],
+        "transformation_rule_id": "forward_difference",
+        "assumption_ids": [
+          "A03",
+          "A05",
+          "A06"
+        ]
+      }
+    }
+  ]
+}

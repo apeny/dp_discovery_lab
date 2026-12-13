@@ -12,6 +12,7 @@
 | M1.3 Mathematical DSL Parser | 已完成 | 用户提供历史最终 pytest：42 项及 60 子测试通过、0.28 秒；当时报告记载 unittest 26/26、0.021 秒 | [M1-03-math-dsl-parser.md](M1-03-math-dsl-parser.md) |
 | M1.4 SymPy Adapter | 保守代数适配已完成 | 本次实测 unittest 47 项、0.528 秒；完整 pytest 63 项及 112 子测试通过、1.22 秒 | [M1-04-sympy-adapter.md](M1-04-sympy-adapter.md) |
 | M1.5 Model-to-AST Adapter | 保守只读适配完成；完整 Scarf 返回 partial | 本次实测 unittest 60 项、1.318 秒；完整 pytest 76 项及 118 子测试通过、2.06 秒 | [M1-05-model-adapter.md](M1-05-model-adapter.md) |
+| M2.1 最小数学变换 | 一至三阶前向差分、Scarf CLI 与实验 JSON 已完成 | 本次实测 unittest 70 项通过、2.489 秒，完整 pytest 86 项及 134 个子测试通过、3.72 秒 | [M2-01-minimal-transformation-demo.md](M2-01-minimal-transformation-demo.md) |
 
 M1.2 用户证据来自聊天“问候交流”（`6b17b269-6bf8-83ee-b1eb-6b565ffbac05`）及本次明确说明。缓存终端片段截断，0.22 秒按用户提供登记，不表示 Work 测得。
 历史 M1.2 文档保留当时“待本地验收”的原始内容，此索引补充最新验收事实。
@@ -40,3 +41,7 @@ M1.5 依据真实 M0 ModelSpec、版本列表及版本读取接口，新增独�
 未解释的自然语言假设、定义域、集合与 LaTeX 明确报告 partial/unsupported；不把 Bellman min 自动改为 inf。
 M0、数据库/schema、既有 M1 API 未修改，未接入 UI。最终模块/控制台入口与文档示例均实际执行；首轮临时目录权限失败及后续通过结果见阶段报告。
 索引更新前备份为 `m1-05-originals/README.md.original`；测试结果为 2026-12-13 本次实测，不代替此前历史证据。
+
+M2.1 复用 M1 Scarf 辅助方程 E02，实现 AST 平移与一至三阶有限前向差分。每阶保存算子式、展开式、来源、版本和适用条件。
+CLI 的完整输出记录在 [Scarf 差分实验 JSON](../../experiments/m2-01-scarf-forward-differences.json)。展开保留各平移点的独立期望。
+本阶段验收于 2026-12-13 执行，复现命令和测试覆盖见阶段报告。索引原文见 [本次备份](m2-01-originals/README.md.original)。
